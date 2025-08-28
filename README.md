@@ -71,4 +71,4 @@ The UI shows:
 - If the camera doesn't open, try another `--camera` index or close other apps using the webcam.
 
 ## License
-MIT
+Andrew
